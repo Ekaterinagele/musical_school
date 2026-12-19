@@ -356,8 +356,8 @@ INSERT INTO public.instrument VALUES (2, 'Пианино Yamaha', 'Клавиш�
 INSERT INTO public.instrument VALUES (3, 'Скрипка Stradivarius', 'Струнный', 'STR-001', 'На ремонте', '/uploads/products/d02f3b7d-1c47-4584-ab7a-9848ea236064.jpg', NULL);
 INSERT INTO public.instrument VALUES (4, 'Синтезатор Roland', 'Клавишный', 'ROL-555', 'В аренде', '/uploads/products/cb2271c9-a629-4f6b-a259-75122666008c.jpg', NULL);
 INSERT INTO public.instrument VALUES (5, 'Саксофон Alto', 'Духовой', 'SAX-777', 'В аренде', '/uploads/products/e2e03aa7-b84f-4ffc-8fa8-f633a89a19dc.jpg', NULL);
-INSERT INTO public.instrument VALUES (6, 'Барабанная установка Pearl', 'Ударный', 'PRL-123', 'В наличии', NULL, NULL);
-INSERT INTO public.instrument VALUES (7, 'Флейта Muramatsu', 'Духовой', 'MUR-456', 'В наличии', '/uploads/products/eee3f463-b28d-41ec-9f19-8da307e79a80.jpg', NULL);
+INSERT INTO public.instrument VALUES (6, 'Барабанная установка Pearl', 'Ударный', 'PRL-123', 'В наличии', '/uploads/products/a8c2a2ae-78b3-4029-9e63-95dccf6f1d75.jpg', NULL);
+INSERT INTO public.instrument VALUES (7, 'Флейта Muramatsu', 'Духовой', 'MUR-456', 'В наличии', '/uploads/products/c22375c9-04fe-4500-bcf0-46719c947d62.jpg', NULL);
 
 
 
