@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const http = axios.create({
-  baseURL: 'https://backend.up.railway.app/api',
+  baseURL: import.meta.env.VITE_API_URL || '/api',
 })
 
 http.interceptors.request.use((config) => {
