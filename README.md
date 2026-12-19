@@ -4,7 +4,7 @@
 
 ## Требования к ПО
 
-Node.js версия 20 и выше, PostgreSQL с pgAdmin, VS Code с двумя терминалами — один для backend, второй для frontend.
+Node.js версия 20 и выше, PostgreSQL с pgAdmin, VS Code с двумя терминалами: один для backend, второй для frontend.
 
 ## 1. База данных
 
