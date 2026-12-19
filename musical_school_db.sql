@@ -351,14 +351,14 @@ ALTER TABLE ONLY public."user" ALTER COLUMN id SET DEFAULT nextval('public.user_
 -- Dependencies: 226
 -- Data for Name: instrument; Type: TABLE DATA; Schema: public; Owner: -
 --
-
-INSERT INTO public.instrument VALUES (4, 'Синтезатор Roland', 'Клавишный', 'ROL-555', 'В аренде', '/uploads/products/cb2271c9-a629-4f6b-a259-75122666008c.jpg', NULL);
-INSERT INTO public.instrument VALUES (3, 'Скрипка Stradivarius', 'Струнный', 'STR-001', 'На ремонте', '/uploads/products/d02f3b7d-1c47-4584-ab7a-9848ea236064.jpg', NULL);
-INSERT INTO public.instrument VALUES (7, 'Флейта Muramatsu', 'Духовой', 'MUR-456', 'В наличии', '/uploads/products/eee3f463-b28d-41ec-9f19-8da307e79a80.jpg', NULL);
-INSERT INTO public.instrument VALUES (2, 'Пианино Yamaha', 'Клавишный', 'YAM-P-9876', 'В наличии', '/uploads/products/9d2c7df1-2fe9-4861-9eb1-7a17ba8b3545.jpg', NULL);
-INSERT INTO public.instrument VALUES (6, 'Барабанная установка Pearl', 'Ударный', 'PRL-123', 'В наличии', NULL, NULL);
-INSERT INTO public.instrument VALUES (5, 'Саксофон Alto', 'Духовой', 'SAX-777', 'В аренде', '/uploads/products/e2e03aa7-b84f-4ffc-8fa8-f633a89a19dc.jpg', NULL);
 INSERT INTO public.instrument VALUES (1, 'Гитара акустическая Yamaha', 'Струнный', 'YAM-12345', 'В аренде', '/uploads/products/2689b5e2-62d4-4a5d-8ef7-2727455beff7.jpg', NULL);
+INSERT INTO public.instrument VALUES (2, 'Пианино Yamaha', 'Клавишный', 'YAM-P-9876', 'В наличии', '/uploads/products/9d2c7df1-2fe9-4861-9eb1-7a17ba8b3545.jpg', NULL);
+INSERT INTO public.instrument VALUES (3, 'Скрипка Stradivarius', 'Струнный', 'STR-001', 'На ремонте', '/uploads/products/d02f3b7d-1c47-4584-ab7a-9848ea236064.jpg', NULL);
+INSERT INTO public.instrument VALUES (4, 'Синтезатор Roland', 'Клавишный', 'ROL-555', 'В аренде', '/uploads/products/cb2271c9-a629-4f6b-a259-75122666008c.jpg', NULL);
+INSERT INTO public.instrument VALUES (5, 'Саксофон Alto', 'Духовой', 'SAX-777', 'В аренде', '/uploads/products/e2e03aa7-b84f-4ffc-8fa8-f633a89a19dc.jpg', NULL);
+INSERT INTO public.instrument VALUES (6, 'Барабанная установка Pearl', 'Ударный', 'PRL-123', 'В наличии', NULL, NULL);
+INSERT INTO public.instrument VALUES (7, 'Флейта Muramatsu', 'Духовой', 'MUR-456', 'В наличии', '/uploads/products/eee3f463-b28d-41ec-9f19-8da307e79a80.jpg', NULL);
+
 
 
 --
